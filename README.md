@@ -1,16 +1,106 @@
-# React + Vite
+# AppVersal Survey Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive web-based survey campaign builder that allows users to create, customize, and preview surveys with a live mobile preview.
 
-Currently, two official plugins are available:
+## 🚀 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+AppVersal Survey Builder is a React-based application designed to simplify survey creation. Users can manage survey questions, customize answer options, configure thank-you pages, and personalize the survey appearance using styling controls.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Create and manage survey questions.
+- Add and delete answer options.
+- Configure question descriptions and titles.
+- Enable or disable additional comments.
+- Configure conditional redirect logic.
+- Customize the Thank You page.
+- Upload images and supported media.
+- Customize colors, typography, spacing, buttons, and layouts.
+- Live mobile preview.
+- Responsive user interface.
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- Vite
+- JavaScript
+- Bootstrap 5
+- CSS3
+- React Icons
+
+## 📁 Project Structure
+
+```text
+appversal-survey-builder/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── MobilePreview.jsx
+│   │   ├── QuestionEditor.jsx
+│   │   └── ThankYouEditor.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/anandkumar123/appversal-survey-builder.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd appversal-survey-builder
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🏗️ Production Build
+
+```bash
+npm run build
+```
+
+The production-ready files will be generated inside the `dist/` directory.
+
+## 🌐 Deployment
+
+Live Demo: Add your deployed project URL here.
+
+## 👨‍💻 Author
+
+**Anand Kumar**
+
+GitHub: https://github.com/anandkumar123
+
+## 📄 License
+
+This project is developed as part of a software development assignment.
